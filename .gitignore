@@ -1,0 +1,15 @@
+.venv/
+.pip-venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+1/*/outputs/*
+!1/*/outputs/.gitkeep
+2/*/outputs/*
+!2/*/outputs/.gitkeep
+3/*/outputs/*
+!3/*/outputs/.gitkeep
